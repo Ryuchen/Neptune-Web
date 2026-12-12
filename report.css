@@ -1,0 +1,28 @@
+* {box-sizing:border-box}
+:root {color-scheme:dark; background:#0d1020; color:#f2efff; font:15px/1.65 system-ui,sans-serif}
+body {margin:0; background:radial-gradient(ellipse at 82% 0,#302258,transparent 45rem)}
+main {width:min(1100px,94%); margin:auto; padding:24px 0 42px}
+header,.bar {display:flex; align-items:center; gap:14px}
+header {letter-spacing:.18em; margin:4px 0 22px}
+header small {margin-left:auto}
+.logo {font:32px Georgia; color:#7decdc}
+section {padding:24px 28px; border-radius:15px; background:#181b30; border:1px solid #33334d; margin-bottom:16px; overflow-wrap:anywhere}
+.hero {background:linear-gradient(112deg,#302257,#212545 68%,#183746); padding-block:36px}
+small,footer,code {font:13px/1.6 ui-monospace,monospace; color:#c1afff}
+code {color:#81eee0}
+h1,h2 {line-height:1.28; margin:9px 0 14px}
+h1 {font-size:clamp(23px,5vw,36px)}
+p,footer {color:#b4bad3}
+.split {display:grid; grid-template-columns:1fr 1fr; gap:0 16px}
+.bar span {width:6em}
+.bar b {text-align:right; min-width:3em}
+meter {flex:1; height:15px; accent-color:#a88bff}
+meter::-webkit-meter-optimum-value {background:#a88bff}
+ul {padding-left:20px}
+li::marker {color:#81eee0}
+table {border-collapse:collapse; width:100%; table-layout:fixed; font:13px/1.55 ui-monospace,monospace}
+td,th {text-align:left; vertical-align:top; padding:10px 6px; border-top:1px solid #33354f}
+th {color:#b9a2ff}
+footer {padding:14px}
+@media(max-width:720px){.split {grid-template-columns:1fr}section{padding:16px}td,th{padding:7px 3px}table{font-size:11px}}
+@media print {body,section,.hero {background:white;color:black}p,th,code,small,footer{color:#333}tr{break-inside:avoid}}
